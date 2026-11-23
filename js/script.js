@@ -15,7 +15,7 @@ function showAnnouncement(){
 }
 showAnnouncement()
 
-//Campus Events API
+//Campus Events API to fetch 
 
 document.getElementById("loadEvents").addEventListener("click", funcction (){
     fetch()
@@ -27,17 +27,7 @@ document.getElementById("loadEvents").addEventListener("click", funcction (){
 });
 
 
-
-
-
-
-
-
-
-
-
-
-
+// To fetch different events on the chool website 
 const eventsContainer = document. getElementById("events-container");
 
 fetch()
@@ -65,3 +55,4 @@ fetch()
 });
 )
 
+//Java script for the dining page
