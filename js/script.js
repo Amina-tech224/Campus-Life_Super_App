@@ -56,3 +56,11 @@ fetch()
 )
 
 //Java script for the dining page
+
+
+
+
+
+
+
+//Java script for campus map page
