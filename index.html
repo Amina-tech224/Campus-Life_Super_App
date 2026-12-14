@@ -13,7 +13,7 @@
 </head>
 <body>
     <header class="text-center my-3">
-        <h1> Millsaps Campus Life</h1>
+        <h1> MILLSAPS CAMPUS LIFE</h1>
         <!--Campus logo-->
             <img src="./images/millsaps logo.jpeg" alt="An image of Millsaps logo" width="35%" />
        
@@ -37,29 +37,40 @@
 
     <main class="container text-center mt-4">
         <h2> Welcome to Campus</h2>
-        <img src="./images/welcomemillsaps1.jpg" alt="An drawing of the Campus" class="img-fluid" />
+        <img src="./images/welcomemillsaps1.jpg" alt="An illustration of Millsaps College Campus" class="img-fluid rounded shadow" />
 
     </main>
 
     <section class="container text mt-4">
         <h3> Quick Access</h3>
-        <nav>
-        <ul class="nav nav-tabs nav-fill">
-            <li class="nav-item">
-                <a class="nav-link active" href="#">Events</a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" href="#">Dining</a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" href="#">Campus Life</a>
-            </li>
-        </ul>
-    </nav>
+        <div class="row mt-4">
+            <div class="col-md-4">
+                <a href="page2.html" class="btn btn-outline-primary w-100"> Events</a>
+            </div>
+            <div class="col-md-4">
+                <a href="page3.html" class="btn btn-outline-primary w-100"> Dining</a>
+            </div>
+            <div class="col-md-4">
+                <a href="page4.html" class="btn btn-outline-primary w-100"> Campus Map</a>
+            </div>
+        </div>
+        
     </section>
+
     <section class="container text-center mt-4">
         <h4> Campus Announcements</h4>
-        <p id="announcement"></p>
+        <div class="card-shadow-sm">
+            <div class="card-body">
+            <p id="announcement">
+                Loading Announcements...
+            </p>
+            </div>
+        </div>
+
+    </section>
+    <section class="container text-center mt-4">
+        <h4> Upcoming Events</h4>
+        <div id="events-container"></div>
     </section>
 
 <!--Bootstrap-->
@@ -71,7 +82,7 @@
 <!-- This part is for getting to the second page of my web site which contains some of the puzzles I've completed and the benefits of 3D puzzles -->
     <a href="page2.html">EVENTS</a>
     <a href="page3.html">DINING</a>
-    <a href="page4.html">CAMPUS <MAP></MAP></a>
+    <a href="page4.html">CAMPUS MAP</a>
 
 </footer>
 </body>

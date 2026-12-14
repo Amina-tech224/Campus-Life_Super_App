@@ -36,34 +36,249 @@
         </ul>
     </nav>
     
-    <main>
+    <main class="container my-4">
         <section class="text-center my-3">
             <h1> Campus Map</h1>
-            <div>
-                <img src="./images/" alt="An image of the campus map" width="35%" />
+            <div class="campus-map-container">
+                <a href="./images/millsaps campus map.webp" target="_blank">
+                    <img src="./images/millsaps campus map.webp" 
+                    alt="Millsaps Campus Map" 
+                    id="campusMap" 
+                    class="img-fluid campus-map">
+                </a>
+                <p class="text-muted mt-2">
+                    Click the map to view large version.
+                </p>
+
             </div>
-        </section>
-        <section>
-            <h2>Campus Buildings</h2>
 
-            <ul>
-                <li>Academic Complex</li>
-                <li>Library</li>
-                <li>Student Center</li>
-                <li>Athletic Center</li>
-            </ul>
+       
+                
+        </section>
+        <section class="mt-5">
+
+            <h3>Campus Buildings</h3>
+            <div class="building-list">
+                <ul class="list-group">
+                    
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(1)">
+                    Millsaps Bell Tower
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(2)">
+                    Whitworth Hall
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(3)">
+                    Sanders Hall
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(4)">
+                    Franklin Residence Hall
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(5)">
+                    Becky Bacot Residence Hall
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(6)">
+                    Sanderson Residence Hall
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(7)">
+                    Franklin W. Olin Hall of Science
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(8)">
+                    Maurice C. Hall Activities Center
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(9)">
+                    Twenty Field (Baseball)
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(10)">
+                    Tennis Courts
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(11)">
+                    Softball Field
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(12)">
+                    Intramural Field
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(13)">
+                    Track & Field / Soccer Facility
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(14)">
+                    James Observatory
+                    </li>
+
+                    <li class="list-group-item building-link"
+                    onclick="showBuildingInfo(15)">
+                    Ranger Field House
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(16)">
+                    Maintenance and Grounds
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(17)">
+                    Windgate Visual Arts Center
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(18)">
+                    Harper Davis Field
+                    </li>
+
+                    <li class="list-group-item building-link"
+                    onclick="showBuildingInfo(19)">
+                    English House
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(20)">
+                    Sullivan-Harrell Hall
+                    </li>
+
+                    <li class="list-group-item"
+                    onclick="showBuildingInfo(21)">
+                A. Boyd Campbell College Center
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(22)">
+                    Sorority Lodges
+                    </li>
+
+                    <li class="list-group-item"
+                    onclick="showBuildingInfo(23)">
+                    Millsaps-Wilson Library
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(24)">
+                    Gertrude C. Ford Academic Complex
+                    </li>
+
+                    <li class="list-group-item"
+                    onclick="showBuildingInfo(25)">
+                    Murrah Hall
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(26)">
+                    Christian Center
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(27)">
+                    John Stone Hall
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(28)">
+                    Reuben's
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(29)">
+                    John Hall
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(30)">
+                    Susanna Hall
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(31)">
+                    Charles Hall
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(32)">
+                    New South Residence Hall
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(33)">
+                    Ezelle Residence Hall
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(34)">
+                    Fraternity Houses
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(35)">
+                    Goodman Residence Hall
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(36)">
+                    President's Residence
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(37)">
+                    Buie House
+                    </li>
+
+                    <li class="list-group-item building-link" 
+                    onclick="showBuildingInfo(38)">
+                    Weems House
+                    </li>
+
+                </ul>
+            </div>
+                    
         </section>
 
-        <section>
+        <section class="mt-5">
 
             <h3> Building Information</h3>
-
-            <article>
-                <h4>Building Name</h4>
-                <p>Hours:</p>
-                <p>Direction:</p>
-            </article>
-            
+            <div class="card shadow">
+                <div class="card-body">
+                    <h4 id="buildingName">
+                        Select a Building
+                    </h4>
+                    <p>
+                        <strong>Hours:</strong> 
+                        <span id="buildingHours">
+                            Select a building.
+                        </span>
+                    
+                    </p>
+                    <p>
+                        <strong>Directions:</strong> 
+                        <span id="buildingDirections">
+                        </span>
+                    </p>
+                </div>
+            </div>
+        </section>
         
     
 
@@ -77,7 +292,7 @@
 <!-- This part is for getting to the second page of my web site which contains some of the puzzles I've completed and the benefits of 3D puzzles -->
     <a href="index.html">HOME</a>
     <a href="page3.html">DINING</a>
-    <a href="page4.html">CAMPUS <MAP></MAP></a>
+    <a href="page4.html">CAMPUS MAP</a>
 
 </footer>
 </body>
