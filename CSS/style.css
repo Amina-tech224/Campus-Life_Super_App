@@ -50,5 +50,5 @@ footer a:hover{ text-decoration: underlines;}
 .building-link{ cursor: pointer; transition: 0.3s;}
 .building-link:hover{background-color: #d8b4f8; color: #000;}
 
-.building-list {max-height: 400px; overflow-y: auto;}
+
 
