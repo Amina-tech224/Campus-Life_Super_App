@@ -50,5 +50,59 @@ footer a:hover{ text-decoration: underlines;}
 .building-link{ cursor: pointer; transition: 0.3s;}
 .building-link:hover{background-color: #d8b4f8; color: #000;}
 
+/* STYLE FOR PAGES */
+
+body {background-color:#f8f5ff; font-family: Arial, Helvetica, sans-serif; color: #333;}
+
+/* Header */
+header{background-color: #c77dff; padding: 20px; border-radius: 10px; margin: 20px;}
+header h1{ color: white; font-weight: bold;}
+header img{ margin-top: 15px; border-radius: 50%; border: 4px white;}
+
+/* Navigation */ 
+.nav-tabs .nav-link { color: #6a0dad; font-weight: bold;}
+.nav-tabs .nav-link.active{ background-color: #e0aaff; color: black;}
+
+/* Welcome */
+main h2{ color: #6a0dad; margin-bottom: 20px;}
+main img{max-height: 400px; object-fit: cover;}
+
+/* Quick Access Buttons */
+.btn-outline-primary{ border-color: #9d4edd; border-color: #9d4edd; font-weight: bold;}
+.btn-outline-primary:hover{ background-color: #9d4edd; border-color: #9d4edd;}
+
+/* Announcements */
+.card{ background-color: #f3d9fa; border: none; border-radius: 12px;}
+.card-body{ padding: 20px;}
+#announcement{ font-size: 1; font-weight: 500;}
+
+/* Footer */
+footer{background-color: #d63384; text-align: center; padding: 20px; margin-top: 40px;}
+footer a {color: white; text-decoration: none; margin: 0 15px; font-weight: bold;}
+footer a:hover{ text-decoration: underlines;}
+
+/* Style for Campus Map Page */
+
+.campus-map-container { position:relative; display:inline-block;}
+
+#campusMap {width: 100%; max-width: 1800px; height: auto;
+    display: block; margin: 0 auto;}
+
+.campus-map {width: 100%; max-width: 1000px; height: auto;
+    display: block; margin: 0 auto;}
+
+/*.building-marker {position: absolute; transform: translate(-50%, -50%); width: 30px; height: 30px; border-radius: 50%;
+    background: red; color: white;
+    font-weight: bold; border: none; cursor: pointer;}
+
+.building-marker:hover { background-color: darkred; color: black;}
+
+.active-marker{ background-color: gold; color: black;}*/
+
+.building-link{ cursor: pointer; transition: 0.3s;}
+.building-link:hover{background-color: #d8b4f8; color: #000;}
+
+.building-list {max-height: 400px; overflow-y: auto;}
+
 
 
