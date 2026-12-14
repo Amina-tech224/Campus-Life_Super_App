@@ -88,6 +88,10 @@ function getNews() {
 
 // Page 3 Dining Page Script
 
+
+/* Not needed since I couldn't find a public API to access the school menu 
+throughout the weekdays.
+
 async function loadMenu() {
     const menuList = document.getElementById("menuList");
     if (!menuList) {
@@ -107,7 +111,9 @@ async function loadMenu() {
     });
 }
    
-loadMenu();
+loadMenu();*/
+
+
 fetch("https://api.elevate-dxp.com")
 .then(response => console.log(response))
 .catch(error => console.log(error));
